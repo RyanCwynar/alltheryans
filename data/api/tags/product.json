@@ -7,7 +7,7 @@
   },
   "ryans": [
     {
-      "id": 46,
+      "id": 47,
       "slug": "ryan-singer",
       "name": "Ryan Singer",
       "number": null,
@@ -49,8 +49,8 @@
       "clusters": [
         "tech",
         "author",
-        "product",
-        "design"
+        "design",
+        "product"
       ],
       "connection_count": 0
     }

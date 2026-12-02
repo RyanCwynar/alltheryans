@@ -3,9 +3,57 @@
     "slug": "business",
     "label": "Business Ryans",
     "kind": "cluster",
-    "count": 6
+    "count": 8
   },
   "ryans": [
+    {
+      "id": 48,
+      "slug": "ryan-t-brown",
+      "name": "Ryan T. Brown",
+      "number": null,
+      "short": "LIC EDITIONS publisher",
+      "title": "Video-game journalist, marketer, and publisher; head of Lost In Cult's games publishing label and its EDITIONS physical-games imprint",
+      "photo": "/images/ryans/ryan-t-brown.jpg",
+      "photo_credit": "X profile photo of @Toadsanime",
+      "photo_license": "public profile photo",
+      "photo_source": "https://x.com/Toadsanime",
+      "birth_year_min": null,
+      "birth_year_max": null,
+      "birth_place": null,
+      "website": "https://linktr.ee/Toadsanime",
+      "lead_summary": "**Ryan T. Brown** is a British video-game journalist, marketer, and publisher. As of December 2026 he runs the games publishing label at Lost In Cult, including the physical-games imprint EDITIONS [1][2][6]. He previously worked in public relations, marketing, and business development at Super Rare Games and at the merchandiser Numskull, and he was a games writer at the *Daily Mirror* [4][8][11][13]. In February 2024 he was one of three winners of the Unsung Hero award at the first Debug Indie Game Awards [16][17].",
+      "occupations": [
+        "journalist",
+        "marketer",
+        "publisher"
+      ],
+      "known_for": [
+        "Heading Lost In Cult's games publishing label and EDITIONS imprint",
+        "Creating the Super Rare Mixtape physical indie compilations",
+        "Games journalism at the Daily Mirror",
+        "A 2024 Debug Indie Game Awards Unsung Hero award"
+      ],
+      "social": [
+        {
+          "platform": "x",
+          "handle": "Toadsanime",
+          "url": "https://x.com/Toadsanime"
+        },
+        {
+          "platform": "linkedin",
+          "handle": "ryan-brown-83507467",
+          "url": "https://www.linkedin.com/in/ryan-brown-83507467"
+        }
+      ],
+      "featured_on": null,
+      "status": "published",
+      "clusters": [
+        "entertainment",
+        "business",
+        "media"
+      ],
+      "connection_count": 0
+    },
     {
       "id": 27,
       "slug": "ryan-cohen",
@@ -177,7 +225,7 @@
       "connection_count": 2
     },
     {
-      "id": 51,
+      "id": 53,
       "slug": "serhant",
       "name": "Ryan Serhant",
       "number": null,
@@ -223,7 +271,7 @@
       "connection_count": 3
     },
     {
-      "id": 45,
+      "id": 46,
       "slug": "ryan-shrout",
       "name": "Ryan Shrout",
       "number": null,
@@ -269,6 +317,49 @@
         "business",
         "hardware",
         "media"
+      ],
+      "connection_count": 0
+    },
+    {
+      "id": 55,
+      "slug": "smith",
+      "name": "Ryan Smith",
+      "number": null,
+      "short": "Qualtrics; Jazz, Mammoth",
+      "title": "American businessman; co-founder and executive chairman of Qualtrics; owner of the Utah Jazz and Utah Mammoth through Smith Entertainment Group",
+      "photo": "/images/ryans/ryan-smith.jpg",
+      "photo_credit": "X profile photo of @RyanQualtrics",
+      "photo_license": "public profile photo",
+      "photo_source": "https://x.com/RyanQualtrics",
+      "birth_year_min": 1978,
+      "birth_year_max": 1978,
+      "birth_place": "Eugene, Oregon, U.S.",
+      "website": "https://www.qualtrics.com/",
+      "lead_summary": "**Ryan Smith** (born June 28, 1978) is an American businessman. He co-founded the experience-management software company Qualtrics in 2002, served as its chief executive officer until July 2020, and has since been its founder and executive chairman [3][4][5]. Through Smith Entertainment Group, he and his wife, Ashley Smith, are the majority owners of the NBA's Utah Jazz and the owners of the NHL's Utah Mammoth [13][14][15][16].",
+      "occupations": [
+        "businessman",
+        "entrepreneur",
+        "executive"
+      ],
+      "known_for": [
+        "Co-founding Qualtrics",
+        "SAP's $8 billion acquisition of Qualtrics",
+        "Owning the Utah Jazz and Utah Mammoth"
+      ],
+      "social": [
+        {
+          "platform": "x",
+          "handle": "RyanQualtrics",
+          "url": "https://x.com/RyanQualtrics"
+        }
+      ],
+      "featured_on": null,
+      "status": "published",
+      "clusters": [
+        "founder",
+        "tech",
+        "business",
+        "sports"
       ],
       "connection_count": 0
     }

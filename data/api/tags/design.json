@@ -3,11 +3,59 @@
     "slug": "design",
     "label": "Design Ryans",
     "kind": "cluster",
-    "count": 1
+    "count": 2
   },
   "ryans": [
     {
-      "id": 46,
+      "id": 45,
+      "slug": "ryan-sael",
+      "name": "Ryan Sael",
+      "number": null,
+      "short": "Designer of 3D explainers",
+      "title": "Designer and creative technologist; author of interactive 3D explainers and mixed-reality demos, including The Plane of Focus",
+      "photo": "/images/ryans/ryan-sael.jpg",
+      "photo_credit": "X profile photo of @RyanSael",
+      "photo_license": "public profile photo",
+      "photo_source": "https://x.com/RyanSael",
+      "birth_year_min": 1991,
+      "birth_year_max": 1991,
+      "birth_place": null,
+      "website": "https://sael.net/",
+      "lead_summary": "**Ryan Sael** is an Indonesian designer and creative technologist. He has worked as a product and interface designer in Singapore, Indonesia, and London, and he publishes interactive 3D explanations and mixed-reality demos on the web [1][2][14]. His public work since 2026 has centered on browser-based Three.js pieces collected at sael.net, including *The Plane of Focus*, an interactive lens lab he announced on X in September 2026 [2][3][17]. He was previously a product designer at N3O Ltd in London, lead UI/UX designer at the Indonesian wedding marketplace Bridestory, and a short-contract desi",
+      "occupations": [
+        "designer",
+        "product-designer",
+        "creative-technologist"
+      ],
+      "known_for": [
+        "The Plane of Focus, an interactive lens lab announced on X in September 2026",
+        "A catalog of browser-based 3D explainers on sael.net",
+        "Tinyfarer, a hand-tracked WebXR mixed-reality game",
+        "Core Design System, a multi-tool UI-kit template"
+      ],
+      "social": [
+        {
+          "platform": "x",
+          "handle": "RyanSael",
+          "url": "https://x.com/RyanSael"
+        },
+        {
+          "platform": "dribbble",
+          "handle": "sael",
+          "url": "https://dribbble.com/sael"
+        }
+      ],
+      "featured_on": null,
+      "status": "published",
+      "clusters": [
+        "tech",
+        "creator",
+        "design"
+      ],
+      "connection_count": 0
+    },
+    {
+      "id": 47,
       "slug": "ryan-singer",
       "name": "Ryan Singer",
       "number": null,
@@ -49,8 +97,8 @@
       "clusters": [
         "tech",
         "author",
-        "product",
-        "design"
+        "design",
+        "product"
       ],
       "connection_count": 0
     }
