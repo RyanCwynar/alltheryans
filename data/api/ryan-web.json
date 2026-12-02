@@ -531,6 +531,18 @@
       "photo": "/images/ryans/ryan-richter.jpg"
     },
     {
+      "id": "ryan-sael",
+      "slug": "ryan-sael",
+      "name": "Ryan Sael",
+      "number": null,
+      "clusters": [
+        "tech",
+        "creator",
+        "design"
+      ],
+      "photo": "/images/ryans/ryan-sael.jpg"
+    },
+    {
       "id": "ryan-shrout",
       "slug": "ryan-shrout",
       "name": "Ryan Shrout",
@@ -551,10 +563,22 @@
       "clusters": [
         "tech",
         "author",
-        "product",
-        "design"
+        "design",
+        "product"
       ],
       "photo": "/images/ryans/ryan-singer.jpg"
+    },
+    {
+      "id": "ryan-t-brown",
+      "slug": "ryan-t-brown",
+      "name": "Ryan T. Brown",
+      "number": null,
+      "clusters": [
+        "entertainment",
+        "business",
+        "media"
+      ],
+      "photo": "/images/ryans/ryan-t-brown.jpg"
     },
     {
       "id": "ryan-vogel",
@@ -638,6 +662,7 @@
       "clusters": [
         "founder",
         "tech",
+        "business",
         "sports"
       ],
       "photo": "/images/ryans/ryan-smith.jpg"

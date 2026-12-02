@@ -3,7 +3,7 @@
     "slug": "media",
     "label": "Media Ryans",
     "kind": "cluster",
-    "count": 5
+    "count": 6
   },
   "ryans": [
     {
@@ -50,7 +50,7 @@
       "connection_count": 2
     },
     {
-      "id": 48,
+      "id": 50,
       "slug": "ryangrowthh",
       "name": "Ryan (@ryangrowthh)",
       "number": 6,
@@ -134,7 +134,55 @@
       "connection_count": 0
     },
     {
-      "id": 49,
+      "id": 48,
+      "slug": "ryan-t-brown",
+      "name": "Ryan T. Brown",
+      "number": null,
+      "short": "LIC EDITIONS publisher",
+      "title": "Video-game journalist, marketer, and publisher; head of Lost In Cult's games publishing label and its EDITIONS physical-games imprint",
+      "photo": "/images/ryans/ryan-t-brown.jpg",
+      "photo_credit": "X profile photo of @Toadsanime",
+      "photo_license": "public profile photo",
+      "photo_source": "https://x.com/Toadsanime",
+      "birth_year_min": null,
+      "birth_year_max": null,
+      "birth_place": null,
+      "website": "https://linktr.ee/Toadsanime",
+      "lead_summary": "**Ryan T. Brown** is a British video-game journalist, marketer, and publisher. As of December 2026 he runs the games publishing label at Lost In Cult, including the physical-games imprint EDITIONS [1][2][6]. He previously worked in public relations, marketing, and business development at Super Rare Games and at the merchandiser Numskull, and he was a games writer at the *Daily Mirror* [4][8][11][13]. In February 2024 he was one of three winners of the Unsung Hero award at the first Debug Indie Game Awards [16][17].",
+      "occupations": [
+        "journalist",
+        "marketer",
+        "publisher"
+      ],
+      "known_for": [
+        "Heading Lost In Cult's games publishing label and EDITIONS imprint",
+        "Creating the Super Rare Mixtape physical indie compilations",
+        "Games journalism at the Daily Mirror",
+        "A 2024 Debug Indie Game Awards Unsung Hero award"
+      ],
+      "social": [
+        {
+          "platform": "x",
+          "handle": "Toadsanime",
+          "url": "https://x.com/Toadsanime"
+        },
+        {
+          "platform": "linkedin",
+          "handle": "ryan-brown-83507467",
+          "url": "https://www.linkedin.com/in/ryan-brown-83507467"
+        }
+      ],
+      "featured_on": null,
+      "status": "published",
+      "clusters": [
+        "entertainment",
+        "business",
+        "media"
+      ],
+      "connection_count": 0
+    },
+    {
+      "id": 51,
       "slug": "seacrest",
       "name": "Ryan Seacrest",
       "number": null,
@@ -178,7 +226,7 @@
       "connection_count": 2
     },
     {
-      "id": 45,
+      "id": 46,
       "slug": "ryan-shrout",
       "name": "Ryan Shrout",
       "number": null,
