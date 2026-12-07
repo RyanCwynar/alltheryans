@@ -3,7 +3,7 @@
     "slug": "media",
     "label": "Media Ryans",
     "kind": "cluster",
-    "count": 6
+    "count": 9
   },
   "ryans": [
     {
@@ -50,7 +50,7 @@
       "connection_count": 2
     },
     {
-      "id": 50,
+      "id": 53,
       "slug": "ryangrowthh",
       "name": "Ryan (@ryangrowthh)",
       "number": 6,
@@ -88,7 +88,7 @@
       "connection_count": 0
     },
     {
-      "id": 42,
+      "id": 44,
       "slug": "ryan-peterman",
       "name": "Ryan Peterman",
       "number": 8,
@@ -134,7 +134,7 @@
       "connection_count": 0
     },
     {
-      "id": 48,
+      "id": 51,
       "slug": "ryan-t-brown",
       "name": "Ryan T. Brown",
       "number": null,
@@ -182,7 +182,114 @@
       "connection_count": 0
     },
     {
-      "id": 51,
+      "id": 36,
+      "slug": "ryan-hollinger",
+      "name": "Ryan Hollinger",
+      "number": null,
+      "short": "Horror video essayist",
+      "title": "YouTube video essayist known for horror-film analysis; director of Hoyever Media Limited",
+      "photo": "/images/ryans/ryan-hollinger.jpg",
+      "photo_credit": "X profile photo of @ryanhollinger",
+      "photo_license": "public profile photo",
+      "photo_source": "https://x.com/ryanhollinger",
+      "birth_year_min": 1994,
+      "birth_year_max": 1994,
+      "birth_place": null,
+      "website": "https://www.youtube.com/@RyanHollinger",
+      "lead_summary": "**Ryan Hollinger** is a British YouTube video essayist based in Northern Ireland. He produces long-form analysis of films and related media, with a focus on horror, on the channel Ryan Hollinger [1][8][9][10]. As of December 7, 2026, the channel had 786,000 subscribers, 185,809,334 views, and 538 videos [1]. He is the director of Hoyever Media Limited, a Northern Ireland company incorporated in 2023 for video production and artistic creation [10][11][12].",
+      "occupations": [
+        "youtuber",
+        "writer",
+        "producer"
+      ],
+      "known_for": [
+        "Horror-focused video essays on YouTube",
+        "A 2016 analysis of Dennis Reynolds from It's Always Sunny in Philadelphia, covered by several entertainment outlets",
+        "Directing Hoyever Media Limited",
+        "Guest lectures on film analysis and animated horror at Ulster University"
+      ],
+      "social": [
+        {
+          "platform": "x",
+          "handle": "ryanhollinger",
+          "url": "https://x.com/ryanhollinger"
+        },
+        {
+          "platform": "youtube",
+          "handle": "@RyanHollinger",
+          "url": "https://www.youtube.com/@RyanHollinger"
+        },
+        {
+          "platform": "patreon",
+          "handle": "ryanhollinger",
+          "url": "https://www.patreon.com/ryanhollinger"
+        },
+        {
+          "platform": "instagram",
+          "handle": "horrorhollinger",
+          "url": "https://www.instagram.com/horrorhollinger"
+        },
+        {
+          "platform": "twitch",
+          "handle": "horrorhollinger",
+          "url": "https://www.twitch.tv/horrorhollinger"
+        }
+      ],
+      "featured_on": null,
+      "status": "published",
+      "clusters": [
+        "film",
+        "creator",
+        "youtube",
+        "media"
+      ],
+      "connection_count": 0
+    },
+    {
+      "id": 42,
+      "slug": "ryan-ottley",
+      "name": "Ryan Ottley",
+      "number": null,
+      "short": "Invincible artist",
+      "title": "American comic-book artist and writer; primary artist of Image Comics' Invincible and artist of Invincible Universe: Battle Beast",
+      "photo": "/images/ryans/ryan-ottley.jpg",
+      "photo_credit": "Gage Skidmore, Wikimedia Commons (cropped and resized)",
+      "photo_license": "CC BY-SA 3.0",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:Ryan_Ottley_by_Gage_Skidmore.jpg",
+      "birth_year_min": 1975,
+      "birth_year_max": 1975,
+      "birth_place": "Portland, Oregon, U.S.",
+      "website": "https://ryanottley.com",
+      "lead_summary": "**Ryan Ottley** (born 1975) is an American comic-book artist and writer. He is best known as the primary artist of *Invincible*, the Image Comics superhero series written by Robert Kirkman, and as a contributing creator on that series, including the co-creation of the character Battle Beast [1][6]. According to his official site, he drew 127 issues of the series' 144-issue run [1]. The series ended with *Invincible* #144, published on February 14, 2018 [7][8]. After that run he drew *The Amazing Spider-Man* and *Hulk* for Marvel Comics, and he finished the *Hulk* series as both writer and arti",
+      "occupations": [
+        "artist",
+        "writer"
+      ],
+      "known_for": [
+        "Primary artist on Image Comics' Invincible, including 127 issues of its 144-issue run",
+        "Co-creating Battle Beast with Robert Kirkman and drawing Invincible Universe: Battle Beast",
+        "Art on Marvel's Amazing Spider-Man and Hulk, including writing the end of the Hulk run",
+        "A 2026 Inkpot Award from Comic-Con International"
+      ],
+      "social": [
+        {
+          "platform": "x",
+          "handle": "RyanOttley",
+          "url": "https://x.com/RyanOttley"
+        }
+      ],
+      "featured_on": null,
+      "status": "published",
+      "clusters": [
+        "entertainment",
+        "creator",
+        "television",
+        "media"
+      ],
+      "connection_count": 0
+    },
+    {
+      "id": 54,
       "slug": "seacrest",
       "name": "Ryan Seacrest",
       "number": null,
@@ -226,7 +333,7 @@
       "connection_count": 2
     },
     {
-      "id": 46,
+      "id": 48,
       "slug": "ryan-shrout",
       "name": "Ryan Shrout",
       "number": null,
@@ -271,6 +378,49 @@
         "tech",
         "business",
         "hardware",
+        "media"
+      ],
+      "connection_count": 0
+    },
+    {
+      "id": 50,
+      "slug": "ryan-stegman",
+      "name": "Ryan Stegman",
+      "number": null,
+      "short": "Venom and Vanish artist",
+      "title": "Comic book artist and writer; penciller of Marvel's Venom, Absolute Carnage, and King in Black, and co-creator of the Image series Vanish",
+      "photo": "/images/ryans/ryan-stegman.jpg",
+      "photo_credit": "X profile photo of @RyanStegman",
+      "photo_license": "public profile photo",
+      "photo_source": "https://x.com/RyanStegman",
+      "birth_year_min": 1980,
+      "birth_year_max": 1981,
+      "birth_place": null,
+      "website": "https://stegmanandfriends.com/",
+      "lead_summary": "**Ryan Stegman** is an American comic book artist and writer. He is known for pencilling Marvel Comics' 2018 *Venom* series with writer Donny Cates, and the related events *Absolute Carnage* and *King in Black*, and for co-creating the Image Comics series *Vanish* [2][19][21][23][27]. In 2026 he wrote the five-issue limited series *Venom: POV*, with interior art by Carlos Gómez [31][32]. He grew up in Troy, Michigan, and posts on X as @RyanStegman [1][5][6].",
+      "occupations": [
+        "comic-book-artist",
+        "writer",
+        "podcaster"
+      ],
+      "known_for": [
+        "Pencilling Marvel's 2018 Venom series with writer Donny Cates, and the events Absolute Carnage and King in Black",
+        "Co-creating the Image/KLC Press series Vanish",
+        "Launching The Superior Spider-Man with writer Dan Slott",
+        "Writing the 2026 limited series Venom: POV"
+      ],
+      "social": [
+        {
+          "platform": "x",
+          "handle": "RyanStegman",
+          "url": "https://x.com/RyanStegman"
+        }
+      ],
+      "featured_on": null,
+      "status": "published",
+      "clusters": [
+        "entertainment",
+        "creator",
         "media"
       ],
       "connection_count": 0
