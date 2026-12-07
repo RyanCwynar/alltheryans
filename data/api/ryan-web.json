@@ -416,6 +416,19 @@
       "photo": "/images/ryans/ryan-holiday.jpg"
     },
     {
+      "id": "ryan-hollinger",
+      "slug": "ryan-hollinger",
+      "name": "Ryan Hollinger",
+      "number": null,
+      "clusters": [
+        "film",
+        "creator",
+        "youtube",
+        "media"
+      ],
+      "photo": "/images/ryans/ryan-hollinger.jpg"
+    },
+    {
       "id": "ryan-leonard",
       "slug": "ryan-leonard",
       "name": "Ryan Leonard",
@@ -476,6 +489,19 @@
         "marketing"
       ],
       "photo": "/images/ryans/ryan-moore.jpg"
+    },
+    {
+      "id": "ryan-ottley",
+      "slug": "ryan-ottley",
+      "name": "Ryan Ottley",
+      "number": null,
+      "clusters": [
+        "entertainment",
+        "creator",
+        "television",
+        "media"
+      ],
+      "photo": "/images/ryans/ryan-ottley.jpg"
     },
     {
       "id": "ryan-perry",
@@ -567,6 +593,18 @@
         "product"
       ],
       "photo": "/images/ryans/ryan-singer.jpg"
+    },
+    {
+      "id": "ryan-stegman",
+      "slug": "ryan-stegman",
+      "name": "Ryan Stegman",
+      "number": null,
+      "clusters": [
+        "entertainment",
+        "creator",
+        "media"
+      ],
+      "photo": "/images/ryans/ryan-stegman.jpg"
     },
     {
       "id": "ryan-t-brown",

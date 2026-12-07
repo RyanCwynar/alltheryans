@@ -3,7 +3,7 @@
     "slug": "film",
     "label": "Film Ryans",
     "kind": "cluster",
-    "count": 6
+    "count": 7
   },
   "ryans": [
     {
@@ -123,7 +123,71 @@
       "connection_count": 0
     },
     {
-      "id": 37,
+      "id": 36,
+      "slug": "ryan-hollinger",
+      "name": "Ryan Hollinger",
+      "number": null,
+      "short": "Horror video essayist",
+      "title": "YouTube video essayist known for horror-film analysis; director of Hoyever Media Limited",
+      "photo": "/images/ryans/ryan-hollinger.jpg",
+      "photo_credit": "X profile photo of @ryanhollinger",
+      "photo_license": "public profile photo",
+      "photo_source": "https://x.com/ryanhollinger",
+      "birth_year_min": 1994,
+      "birth_year_max": 1994,
+      "birth_place": null,
+      "website": "https://www.youtube.com/@RyanHollinger",
+      "lead_summary": "**Ryan Hollinger** is a British YouTube video essayist based in Northern Ireland. He produces long-form analysis of films and related media, with a focus on horror, on the channel Ryan Hollinger [1][8][9][10]. As of December 7, 2026, the channel had 786,000 subscribers, 185,809,334 views, and 538 videos [1]. He is the director of Hoyever Media Limited, a Northern Ireland company incorporated in 2023 for video production and artistic creation [10][11][12].",
+      "occupations": [
+        "youtuber",
+        "writer",
+        "producer"
+      ],
+      "known_for": [
+        "Horror-focused video essays on YouTube",
+        "A 2016 analysis of Dennis Reynolds from It's Always Sunny in Philadelphia, covered by several entertainment outlets",
+        "Directing Hoyever Media Limited",
+        "Guest lectures on film analysis and animated horror at Ulster University"
+      ],
+      "social": [
+        {
+          "platform": "x",
+          "handle": "ryanhollinger",
+          "url": "https://x.com/ryanhollinger"
+        },
+        {
+          "platform": "youtube",
+          "handle": "@RyanHollinger",
+          "url": "https://www.youtube.com/@RyanHollinger"
+        },
+        {
+          "platform": "patreon",
+          "handle": "ryanhollinger",
+          "url": "https://www.patreon.com/ryanhollinger"
+        },
+        {
+          "platform": "instagram",
+          "handle": "horrorhollinger",
+          "url": "https://www.instagram.com/horrorhollinger"
+        },
+        {
+          "platform": "twitch",
+          "handle": "horrorhollinger",
+          "url": "https://www.twitch.tv/horrorhollinger"
+        }
+      ],
+      "featured_on": null,
+      "status": "published",
+      "clusters": [
+        "film",
+        "creator",
+        "youtube",
+        "media"
+      ],
+      "connection_count": 0
+    },
+    {
+      "id": 38,
       "slug": "ryan-lightbourn",
       "name": "Ryan Lightbourn",
       "number": null,
