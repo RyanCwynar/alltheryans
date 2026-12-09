@@ -7,7 +7,7 @@
   },
   "ryans": [
     {
-      "id": 35,
+      "id": 36,
       "slug": "ryan-holiday",
       "name": "Ryan Holiday",
       "number": 5,
@@ -43,14 +43,14 @@
       "featured_on": null,
       "status": "published",
       "clusters": [
-        "author",
         "media",
+        "author",
         "philosophy"
       ],
       "connection_count": 2
     },
     {
-      "id": 57,
+      "id": 59,
       "slug": "shazier",
       "name": "Ryan Shazier",
       "number": null,
@@ -94,7 +94,7 @@
       "connection_count": 3
     },
     {
-      "id": 49,
+      "id": 51,
       "slug": "ryan-singer",
       "name": "Ryan Singer",
       "number": null,

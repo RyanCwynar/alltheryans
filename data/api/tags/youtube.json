@@ -3,7 +3,7 @@
     "slug": "youtube",
     "label": "YouTube Ryans",
     "kind": "cluster",
-    "count": 4
+    "count": 5
   },
   "ryans": [
     {
@@ -42,7 +42,7 @@
       "connection_count": 0
     },
     {
-      "id": 36,
+      "id": 37,
       "slug": "ryan-hollinger",
       "name": "Ryan Hollinger",
       "number": null,
@@ -140,7 +140,7 @@
       "connection_count": 0
     },
     {
-      "id": 60,
+      "id": 62,
       "slug": "trahan",
       "name": "Ryan Trahan",
       "number": null,
@@ -175,6 +175,56 @@
       "clusters": [
         "creator",
         "youtube"
+      ],
+      "connection_count": 0
+    },
+    {
+      "id": 33,
+      "slug": "ryan-hall",
+      "name": "Ryan Hall, Y'all",
+      "number": null,
+      "short": "Internet's Weather Man",
+      "title": "Digital meteorologist and YouTuber known for long-format severe-weather livestreams; founder of the disaster-relief nonprofit The Y'all Squad",
+      "photo": "/images/ryans/ryan-hall.jpg",
+      "photo_credit": "X profile photo of @ryanhallyall",
+      "photo_license": "public profile photo",
+      "photo_source": "https://x.com/ryanhallyall",
+      "birth_year_min": null,
+      "birth_year_max": null,
+      "birth_place": null,
+      "website": "https://ryanhallyall.com",
+      "lead_summary": "**Ryan Hall**, known online as **Ryan Hall, Y'all**, is an American digital meteorologist and YouTuber from Pikeville, Kentucky, who hosts long-format livestreams of tornado outbreaks, hurricanes, and winter storms on YouTube [2][3][4]. He calls himself \"The Internet's Weather Man\" and a \"digital meteorologist\" [1][3][15]. He studied meteorology at Mississippi State University without completing a bachelor's degree, and worked in the weather center of the eastern Kentucky television station WYMT before turning to storm chasing and online video [3][4][23]. He posted his first weather video on Y",
+      "occupations": [
+        "digital-meteorologist",
+        "youtuber",
+        "storm-chaser",
+        "philanthropist"
+      ],
+      "known_for": [
+        "Long-format YouTube livestreams of tornado outbreaks, hurricanes, and winter storms",
+        "Calling himself \"The Internet's Weather Man\" and a \"digital meteorologist\"",
+        "Coverage of the December 10, 2021, western Kentucky tornado outbreak that brought the channel its first large audience",
+        "The Y'all Squad, a disaster-relief nonprofit funded largely by viewers",
+        "Debate among meteorologists over sensational thumbnails and titles"
+      ],
+      "social": [
+        {
+          "platform": "x",
+          "handle": "ryanhallyall",
+          "url": "https://x.com/ryanhallyall"
+        },
+        {
+          "platform": "youtube",
+          "handle": "@RyanHallYall",
+          "url": "https://www.youtube.com/@RyanHallYall"
+        }
+      ],
+      "featured_on": null,
+      "status": "published",
+      "clusters": [
+        "creator",
+        "youtube",
+        "media"
       ],
       "connection_count": 0
     }

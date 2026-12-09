@@ -1,6 +1,6 @@
 {
   "ryan": {
-    "id": 35,
+    "id": 36,
     "slug": "ryan-holiday",
     "name": "Ryan Holiday",
     "number": 5,
@@ -36,8 +36,8 @@
     "featured_on": null,
     "status": "published",
     "clusters": [
-      "author",
       "media",
+      "author",
       "philosophy"
     ],
     "connection_count": 0,
