@@ -3,7 +3,7 @@
     "slug": "athlete",
     "label": "Athlete Ryans",
     "kind": "cluster",
-    "count": 9
+    "count": 10
   },
   "ryans": [
     {
@@ -78,6 +78,47 @@
         "athlete",
         "sports",
         "hockey"
+      ],
+      "connection_count": 0
+    },
+    {
+      "id": 47,
+      "slug": "ryan-preece",
+      "name": "Ryan Preece",
+      "number": 60,
+      "short": "NASCAR Cup winner, RFK",
+      "title": "NASCAR Cup Series driver for RFK Racing; 2013 NASCAR Whelen Modified Tour champion",
+      "photo": "/images/ryans/ryan-preece.jpg",
+      "photo_credit": "Zach Catanzareti, Wikimedia Commons (cropped and resized)",
+      "photo_license": "CC BY-SA 2.0",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:Ryan_Preece_Homestead_2018.jpg",
+      "birth_year_min": 1990,
+      "birth_year_max": 1990,
+      "birth_place": "Berlin, Connecticut, U.S.",
+      "website": "https://www.ryanpreeceracing.com/",
+      "lead_summary": "**Ryan Preece** (born October 25, 1990) is an American stock car racing driver from Berlin, Connecticut, who competes in the NASCAR Cup Series for RFK Racing [3][31]. He drove the team's No. 60 Ford in 2025 and 2026 [3][6]. On November 4, 2026, RFK Racing announced that he will move to its No. 6 Ford beginning with the 2027 season, succeeding co-owner and driver Brad Keselowski [4][5].",
+      "occupations": [
+        "racing-driver"
+      ],
+      "known_for": [
+        "First points-paying NASCAR Cup Series win at Daytona in August 2026, which secured the final spot in The Chase",
+        "Winning the 2026 Cook Out Clash exhibition race at Bowman Gray Stadium",
+        "2013 NASCAR Whelen Modified Tour championship, then the youngest in tour history",
+        "Two NASCAR Xfinity Series wins (Iowa 2017, Bristol 2018)",
+        "Winning his first NASCAR Truck Series start, at Nashville in 2021"
+      ],
+      "social": [
+        {
+          "platform": "x",
+          "handle": "RyanPreece_",
+          "url": "https://x.com/RyanPreece_"
+        }
+      ],
+      "featured_on": null,
+      "status": "published",
+      "clusters": [
+        "athlete",
+        "motorsport"
       ],
       "connection_count": 0
     },
@@ -314,7 +355,7 @@
       "connection_count": 0
     },
     {
-      "id": 58,
+      "id": 59,
       "slug": "shazier",
       "name": "Ryan Shazier",
       "number": null,

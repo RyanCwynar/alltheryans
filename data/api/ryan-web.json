@@ -556,6 +556,17 @@
       "photo": "/images/ryans/ryan-poles.jpg"
     },
     {
+      "id": "ryan-preece",
+      "slug": "ryan-preece",
+      "name": "Ryan Preece",
+      "number": 60,
+      "clusters": [
+        "athlete",
+        "motorsport"
+      ],
+      "photo": "/images/ryans/ryan-preece.jpg"
+    },
+    {
       "id": "ryan-richter",
       "slug": "ryan-richter",
       "name": "Ryan Richter",
