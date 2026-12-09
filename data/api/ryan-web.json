@@ -381,6 +381,18 @@
       "photo": "/images/ryans/ryan-greenblatt.jpg"
     },
     {
+      "id": "ryan-hall",
+      "slug": "ryan-hall",
+      "name": "Ryan Hall, Y'all",
+      "number": null,
+      "clusters": [
+        "creator",
+        "youtube",
+        "media"
+      ],
+      "photo": "/images/ryans/ryan-hall.jpg"
+    },
+    {
       "id": "ryan-helsley",
       "slug": "ryan-helsley",
       "name": "Ryan Helsley",
@@ -409,8 +421,8 @@
       "name": "Ryan Holiday",
       "number": 5,
       "clusters": [
-        "author",
         "media",
+        "author",
         "philosophy"
       ],
       "photo": "/images/ryans/ryan-holiday.jpg"
