@@ -3,7 +3,7 @@
     "slug": "founder",
     "label": "Founder Ryans",
     "kind": "cluster",
-    "count": 20
+    "count": 21
   },
   "ryans": [
     {
@@ -582,6 +582,58 @@
         "founder",
         "tech",
         "investor"
+      ],
+      "connection_count": 0
+    },
+    {
+      "id": 48,
+      "slug": "ryan-r-hughes",
+      "name": "Ryan R. Hughes",
+      "number": null,
+      "short": "Omarchy core team",
+      "title": "Partner at the digital agency Oodle and a founding member of the Omarchy core team, which maintains DHH's Arch-based Linux distribution",
+      "photo": "/images/ryans/ryan-r-hughes.jpg",
+      "photo_credit": "X profile photo of @ryanrhughes",
+      "photo_license": "public profile photo",
+      "photo_source": "https://x.com/ryanrhughes",
+      "birth_year_min": null,
+      "birth_year_max": null,
+      "birth_place": null,
+      "website": "https://ryanhughes.me/",
+      "lead_summary": "**Ryan R. Hughes** is an American technologist and entrepreneur, a partner at the digital marketing agency Oodle, and a maintainer of Omarchy, the Arch Linux-based distribution created by David Heinemeier Hansson (DHH) [1][4][7]. He is a member of the inaugural Omarchy Core Team, which DHH announced on August 19, 2026, describing Hughes as his \"wingman on Omarchy since day one\" [8]. Omarchy's teams page lists him in the Core group [9].",
+      "occupations": [
+        "software-engineer",
+        "open-source-maintainer",
+        "entrepreneur",
+        "podcaster"
+      ],
+      "known_for": [
+        "Maintaining Omarchy, the Arch-based Linux distribution created by DHH, as a member of its core team",
+        "Contributions to Omarchy's installer, packaging, hardware support, gaming, theming, CLI tooling and package repository",
+        "Work on Omarchy 4.0 (Quattro), including the Quickshell desktop shell and its plugin system",
+        "Co-founding the digital marketing agency Oodle in 2009",
+        "Herald, a changelog and release-notes platform",
+        "Little Arms, an unofficial Linux desktop client for Rex",
+        "Co-hosting the Not Brothers Podcast"
+      ],
+      "social": [
+        {
+          "platform": "x",
+          "handle": "ryanrhughes",
+          "url": "https://x.com/ryanrhughes"
+        },
+        {
+          "platform": "github",
+          "handle": "ryanrhughes",
+          "url": "https://github.com/ryanrhughes"
+        }
+      ],
+      "featured_on": null,
+      "status": "published",
+      "clusters": [
+        "founder",
+        "tech",
+        "open-source"
       ],
       "connection_count": 0
     },

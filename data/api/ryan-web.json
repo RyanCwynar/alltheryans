@@ -591,6 +591,18 @@
       "photo": "/images/ryans/ryan-preece.jpg"
     },
     {
+      "id": "ryan-r-hughes",
+      "slug": "ryan-r-hughes",
+      "name": "Ryan R. Hughes",
+      "number": null,
+      "clusters": [
+        "founder",
+        "tech",
+        "open-source"
+      ],
+      "photo": "/images/ryans/ryan-r-hughes.jpg"
+    },
+    {
       "id": "ryan-richter",
       "slug": "ryan-richter",
       "name": "Ryan Richter",
