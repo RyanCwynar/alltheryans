@@ -1,6 +1,6 @@
 {
   "ryan": {
-    "id": 40,
+    "id": 42,
     "slug": "ryan-mckenzie",
     "name": "Ryan McKenzie",
     "number": null,
@@ -40,8 +40,8 @@
     "status": "published",
     "clusters": [
       "business",
-      "ecommerce",
       "marketing",
+      "ecommerce",
       "canada"
     ],
     "connection_count": 0,

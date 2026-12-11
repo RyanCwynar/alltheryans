@@ -1,8 +1,8 @@
 {
-  "count": 62,
+  "count": 65,
   "ryans": [
     {
-      "id": 55,
+      "id": 58,
       "slug": "ryangrowthh",
       "name": "Ryan (@ryangrowthh)",
       "number": 6,
@@ -152,7 +152,7 @@
       "connection_count": 0
     },
     {
-      "id": 53,
+      "id": 56,
       "slug": "ryan-t-brown",
       "name": "Ryan T. Brown",
       "number": null,
@@ -1105,6 +1105,55 @@
     },
     {
       "id": 36,
+      "slug": "ryan-hill",
+      "name": "Ryan Hill",
+      "number": null,
+      "short": "Lords of the Fallen CCO",
+      "title": "Chief creative officer at CI Games working on Lords of the Fallen II; previously the company's chief brand officer and global brand and marketing director",
+      "photo": "/images/ryans/ryan-hill.jpg",
+      "photo_credit": "X profile photo of @Ryvnhll",
+      "photo_license": "public profile photo",
+      "photo_source": "https://x.com/Ryvnhll",
+      "birth_year_min": null,
+      "birth_year_max": null,
+      "birth_place": null,
+      "website": "",
+      "lead_summary": "**Ryan Hill** is a video game executive who is chief creative officer at CI Games, the developer and publisher of the *Lords of the Fallen* series, and works on its sequel, *Lords of the Fallen II* [1][15][18]. His X bio reads \"Chief Creative Officer, Lords of the Fallen II\" [1]. He came to the role from marketing and brand work: game credits list him in marketing roles at Bossa Studios in 2019 and 2020 and at CI Games from 2021, and in 2025 he was publicly identified as CI Games' chief brand officer [7][8][12][13].",
+      "occupations": [
+        "executive",
+        "marketing-executive",
+        "brand-strategist"
+      ],
+      "known_for": [
+        "Chief creative officer at CI Games on Lords of the Fallen II",
+        "Hosting and leading discussion in CI Games' developer video series \"Lifting the Veil\"",
+        "Marketing and brand work on the 2023 Lords of the Fallen, whose campaign was a 2024 MCV/DEVELOP Awards finalist for Media Campaign of the Year",
+        "The Gamescom 2025 \"Tattoo Sanctum\" activation for the Lords of the Fallen II reveal",
+        "Describing the sequel as \"a game made by adults for adults\""
+      ],
+      "social": [
+        {
+          "platform": "x",
+          "handle": "Ryvnhll",
+          "url": "https://x.com/Ryvnhll"
+        },
+        {
+          "platform": "linkedin",
+          "handle": "ryan-hill-28b03934",
+          "url": "https://www.linkedin.com/in/ryan-hill-28b03934"
+        }
+      ],
+      "featured_on": null,
+      "status": "published",
+      "clusters": [
+        "entertainment",
+        "business",
+        "marketing"
+      ],
+      "connection_count": 0
+    },
+    {
+      "id": 37,
       "slug": "ryan-holiday",
       "name": "Ryan Holiday",
       "number": 5,
@@ -1147,7 +1196,7 @@
       "connection_count": 2
     },
     {
-      "id": 37,
+      "id": 38,
       "slug": "ryan-hollinger",
       "name": "Ryan Hollinger",
       "number": null,
@@ -1291,6 +1340,58 @@
       "connection_count": 0
     },
     {
+      "id": 50,
+      "slug": "ryan-r-hughes",
+      "name": "Ryan R. Hughes",
+      "number": null,
+      "short": "Omarchy core team",
+      "title": "Partner at the digital agency Oodle and a founding member of the Omarchy core team, which maintains DHH's Arch-based Linux distribution",
+      "photo": "/images/ryans/ryan-r-hughes.jpg",
+      "photo_credit": "X profile photo of @ryanrhughes",
+      "photo_license": "public profile photo",
+      "photo_source": "https://x.com/ryanrhughes",
+      "birth_year_min": null,
+      "birth_year_max": null,
+      "birth_place": null,
+      "website": "https://ryanhughes.me/",
+      "lead_summary": "**Ryan R. Hughes** is an American technologist and entrepreneur, a partner at the digital marketing agency Oodle, and a maintainer of Omarchy, the Arch Linux-based distribution created by David Heinemeier Hansson (DHH) [1][4][7]. He is a member of the inaugural Omarchy Core Team, which DHH announced on August 19, 2026, describing Hughes as his \"wingman on Omarchy since day one\" [8]. Omarchy's teams page lists him in the Core group [9].",
+      "occupations": [
+        "software-engineer",
+        "open-source-maintainer",
+        "entrepreneur",
+        "podcaster"
+      ],
+      "known_for": [
+        "Maintaining Omarchy, the Arch-based Linux distribution created by DHH, as a member of its core team",
+        "Contributions to Omarchy's installer, packaging, hardware support, gaming, theming, CLI tooling and package repository",
+        "Work on Omarchy 4.0 (Quattro), including the Quickshell desktop shell and its plugin system",
+        "Co-founding the digital marketing agency Oodle in 2009",
+        "Herald, a changelog and release-notes platform",
+        "Little Arms, an unofficial Linux desktop client for Rex",
+        "Co-hosting the Not Brothers Podcast"
+      ],
+      "social": [
+        {
+          "platform": "x",
+          "handle": "ryanrhughes",
+          "url": "https://x.com/ryanrhughes"
+        },
+        {
+          "platform": "github",
+          "handle": "ryanrhughes",
+          "url": "https://github.com/ryanrhughes"
+        }
+      ],
+      "featured_on": null,
+      "status": "published",
+      "clusters": [
+        "founder",
+        "tech",
+        "open-source"
+      ],
+      "connection_count": 0
+    },
+    {
       "id": 19,
       "slug": "humphries",
       "name": "Ryan Humphries",
@@ -1330,6 +1431,50 @@
       "connection_count": 0
     },
     {
+      "id": 39,
+      "slug": "ryan-jones",
+      "name": "Ryan Jones",
+      "number": null,
+      "short": "Flighty founder and CEO",
+      "title": "App entrepreneur; founder and CEO of the flight-tracking app Flighty, a 2023 Apple Design Award winner; creator of the weather app Weather Line",
+      "photo": "/images/ryans/ryan-jones.jpg",
+      "photo_credit": "X profile photo of @rjonesy",
+      "photo_license": "public profile photo",
+      "photo_source": "https://x.com/rjonesy",
+      "birth_year_min": null,
+      "birth_year_max": null,
+      "birth_place": null,
+      "website": "https://flighty.com",
+      "lead_summary": "**Ryan Jones** is an American app entrepreneur based in Austin, Texas, and the founder and CEO of Flighty, a flight-tracking app for Apple devices [1][3][9]. His X bio describes him as \"Founder CEO @Flighty,\" an \"Apple Design Award Winner,\" and someone who \"Sold @weatherlineapp,\" and lists him as an alumnus of Duke University and Apple [1]. Flighty won the 2023 Apple Design Award for Interaction and was a finalist for Apple's 2023 iPhone App of the Year [7][8][27]. Before Flighty, he created Weather Line, an iPhone weather app launched in 2013 that was sold to an unnamed buyer in March 2021 [1",
+      "occupations": [
+        "entrepreneur",
+        "product-designer",
+        "app-developer"
+      ],
+      "known_for": [
+        "Founding and leading Flighty, a flight-tracking app for Apple devices",
+        "Flighty's 2023 Apple Design Award for Interaction",
+        "Flighty being named a finalist for Apple's 2023 iPhone App of the Year",
+        "Creating Weather Line, an iOS weather app built around a temperature line graph, which was sold to an unnamed buyer in 2021",
+        "Posts on X about app design, Apple products, and AI tools"
+      ],
+      "social": [
+        {
+          "platform": "x",
+          "handle": "rjonesy",
+          "url": "https://x.com/rjonesy"
+        }
+      ],
+      "featured_on": null,
+      "status": "published",
+      "clusters": [
+        "founder",
+        "tech",
+        "design"
+      ],
+      "connection_count": 0
+    },
+    {
       "id": 20,
       "slug": "kaji",
       "name": "Ryan Kaji",
@@ -1364,7 +1509,7 @@
       "connection_count": 0
     },
     {
-      "id": 38,
+      "id": 40,
       "slug": "ryan-leonard",
       "name": "Ryan Leonard",
       "number": 10,
@@ -1400,7 +1545,7 @@
       "connection_count": 0
     },
     {
-      "id": 39,
+      "id": 41,
       "slug": "ryan-lightbourn",
       "name": "Ryan Lightbourn",
       "number": null,
@@ -1497,7 +1642,7 @@
       "connection_count": 4
     },
     {
-      "id": 40,
+      "id": 42,
       "slug": "ryan-mckenzie",
       "name": "Ryan McKenzie",
       "number": null,
@@ -1537,14 +1682,14 @@
       "status": "published",
       "clusters": [
         "business",
-        "ecommerce",
         "marketing",
+        "ecommerce",
         "canada"
       ],
       "connection_count": 0
     },
     {
-      "id": 41,
+      "id": 43,
       "slug": "ryan-miller",
       "name": "Ryan Miller",
       "number": null,
@@ -1580,7 +1725,7 @@
       "connection_count": 0
     },
     {
-      "id": 42,
+      "id": 44,
       "slug": "ryan-moore",
       "name": "Ryan Moore",
       "number": 7,
@@ -1655,7 +1800,7 @@
       "connection_count": 0
     },
     {
-      "id": 43,
+      "id": 45,
       "slug": "ryan-ottley",
       "name": "Ryan Ottley",
       "number": null,
@@ -1698,7 +1843,7 @@
       "connection_count": 0
     },
     {
-      "id": 44,
+      "id": 46,
       "slug": "ryan-perry",
       "name": "Ryan Perry",
       "number": null,
@@ -1739,7 +1884,7 @@
       "connection_count": 0
     },
     {
-      "id": 45,
+      "id": 47,
       "slug": "ryan-peterman",
       "name": "Ryan Peterman",
       "number": 8,
@@ -1869,7 +2014,7 @@
       "connection_count": 2
     },
     {
-      "id": 46,
+      "id": 48,
       "slug": "ryan-poles",
       "name": "Ryan Poles",
       "number": null,
@@ -1906,7 +2051,7 @@
       "connection_count": 4
     },
     {
-      "id": 47,
+      "id": 49,
       "slug": "ryan-preece",
       "name": "Ryan Preece",
       "number": 60,
@@ -1992,7 +2137,7 @@
       "connection_count": 2
     },
     {
-      "id": 48,
+      "id": 51,
       "slug": "ryan-richter",
       "name": "Ryan Richter",
       "number": null,
@@ -2027,7 +2172,7 @@
       "connection_count": 0
     },
     {
-      "id": 49,
+      "id": 52,
       "slug": "ryan-sael",
       "name": "Ryan Sael",
       "number": null,
@@ -2075,7 +2220,7 @@
       "connection_count": 0
     },
     {
-      "id": 56,
+      "id": 59,
       "slug": "seacrest",
       "name": "Ryan Seacrest",
       "number": null,
@@ -2119,7 +2264,7 @@
       "connection_count": 2
     },
     {
-      "id": 57,
+      "id": 60,
       "slug": "selkis",
       "name": "Ryan Selkis",
       "number": null,
@@ -2161,7 +2306,7 @@
       "connection_count": 0
     },
     {
-      "id": 58,
+      "id": 61,
       "slug": "serhant",
       "name": "Ryan Serhant",
       "number": null,
@@ -2207,7 +2352,7 @@
       "connection_count": 3
     },
     {
-      "id": 59,
+      "id": 62,
       "slug": "shazier",
       "name": "Ryan Shazier",
       "number": null,
@@ -2251,7 +2396,7 @@
       "connection_count": 3
     },
     {
-      "id": 50,
+      "id": 53,
       "slug": "ryan-shrout",
       "name": "Ryan Shrout",
       "number": null,
@@ -2301,7 +2446,7 @@
       "connection_count": 0
     },
     {
-      "id": 51,
+      "id": 54,
       "slug": "ryan-singer",
       "name": "Ryan Singer",
       "number": null,
@@ -2349,7 +2494,7 @@
       "connection_count": 0
     },
     {
-      "id": 60,
+      "id": 63,
       "slug": "smith",
       "name": "Ryan Smith",
       "number": null,
@@ -2392,7 +2537,7 @@
       "connection_count": 0
     },
     {
-      "id": 52,
+      "id": 55,
       "slug": "ryan-stegman",
       "name": "Ryan Stegman",
       "number": null,
@@ -2435,7 +2580,7 @@
       "connection_count": 0
     },
     {
-      "id": 61,
+      "id": 64,
       "slug": "tedder",
       "name": "Ryan Tedder",
       "number": null,
@@ -2471,7 +2616,7 @@
       "connection_count": 0
     },
     {
-      "id": 62,
+      "id": 65,
       "slug": "trahan",
       "name": "Ryan Trahan",
       "number": null,
@@ -2510,7 +2655,7 @@
       "connection_count": 0
     },
     {
-      "id": 54,
+      "id": 57,
       "slug": "ryan-vogel",
       "name": "Ryan Vogel",
       "number": null,
@@ -2624,13 +2769,13 @@
       "slug": "tech",
       "label": "Tech Ryans",
       "kind": "cluster",
-      "count": 25
+      "count": 27
     },
     {
       "slug": "founder",
       "label": "Founder Ryans",
       "kind": "cluster",
-      "count": 20
+      "count": 22
     },
     {
       "slug": "creator",
@@ -2642,7 +2787,7 @@
       "slug": "entertainment",
       "label": "Entertainment Ryans",
       "kind": "cluster",
-      "count": 11
+      "count": 12
     },
     {
       "slug": "athlete",
@@ -2660,7 +2805,7 @@
       "slug": "business",
       "label": "Business Ryans",
       "kind": "cluster",
-      "count": 8
+      "count": 9
     },
     {
       "slug": "film",
@@ -2669,16 +2814,16 @@
       "count": 7
     },
     {
-      "slug": "sports",
-      "label": "Sports Ryans",
+      "slug": "open-source",
+      "label": "Open-source Ryans",
       "kind": "cluster",
       "count": 7
     },
     {
-      "slug": "open-source",
-      "label": "Open-source Ryans",
+      "slug": "sports",
+      "label": "Sports Ryans",
       "kind": "cluster",
-      "count": 6
+      "count": 7
     },
     {
       "slug": "football",
@@ -2711,8 +2856,20 @@
       "count": 3
     },
     {
+      "slug": "design",
+      "label": "Design Ryans",
+      "kind": "cluster",
+      "count": 3
+    },
+    {
       "slug": "hardware",
       "label": "Hardware Ryans",
+      "kind": "cluster",
+      "count": 3
+    },
+    {
+      "slug": "marketing",
+      "label": "Marketing Ryans",
       "kind": "cluster",
       "count": 3
     },
@@ -2729,12 +2886,6 @@
       "count": 3
     },
     {
-      "slug": "design",
-      "label": "Design Ryans",
-      "kind": "cluster",
-      "count": 2
-    },
-    {
       "slug": "education",
       "label": "Education Ryans",
       "kind": "cluster",
@@ -2749,12 +2900,6 @@
     {
       "slug": "logistics",
       "label": "Logistics Ryans",
-      "kind": "cluster",
-      "count": 2
-    },
-    {
-      "slug": "marketing",
-      "label": "Marketing Ryans",
       "kind": "cluster",
       "count": 2
     },

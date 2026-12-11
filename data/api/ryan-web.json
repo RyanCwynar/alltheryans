@@ -416,6 +416,18 @@
       "photo": "/images/ryans/ryan-hemsworth.jpg"
     },
     {
+      "id": "ryan-hill",
+      "slug": "ryan-hill",
+      "name": "Ryan Hill",
+      "number": null,
+      "clusters": [
+        "entertainment",
+        "business",
+        "marketing"
+      ],
+      "photo": "/images/ryans/ryan-hill.jpg"
+    },
+    {
       "id": "ryan-holiday",
       "slug": "ryan-holiday",
       "name": "Ryan Holiday",
@@ -439,6 +451,18 @@
         "media"
       ],
       "photo": "/images/ryans/ryan-hollinger.jpg"
+    },
+    {
+      "id": "ryan-jones",
+      "slug": "ryan-jones",
+      "name": "Ryan Jones",
+      "number": null,
+      "clusters": [
+        "founder",
+        "tech",
+        "design"
+      ],
+      "photo": "/images/ryans/ryan-jones.jpg"
     },
     {
       "id": "ryan-leonard",
@@ -472,8 +496,8 @@
       "number": null,
       "clusters": [
         "business",
-        "ecommerce",
         "marketing",
+        "ecommerce",
         "canada"
       ],
       "photo": "/images/ryans/ryan-mckenzie.jpg"
@@ -565,6 +589,18 @@
         "motorsport"
       ],
       "photo": "/images/ryans/ryan-preece.jpg"
+    },
+    {
+      "id": "ryan-r-hughes",
+      "slug": "ryan-r-hughes",
+      "name": "Ryan R. Hughes",
+      "number": null,
+      "clusters": [
+        "founder",
+        "tech",
+        "open-source"
+      ],
+      "photo": "/images/ryans/ryan-r-hughes.jpg"
     },
     {
       "id": "ryan-richter",
