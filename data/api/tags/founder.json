@@ -3,7 +3,7 @@
     "slug": "founder",
     "label": "Founder Ryans",
     "kind": "cluster",
-    "count": 21
+    "count": 22
   },
   "ryans": [
     {
@@ -140,7 +140,7 @@
       "connection_count": 0
     },
     {
-      "id": 43,
+      "id": 44,
       "slug": "ryan-moore",
       "name": "Ryan Moore",
       "number": 7,
@@ -586,7 +586,7 @@
       "connection_count": 0
     },
     {
-      "id": 48,
+      "id": 50,
       "slug": "ryan-r-hughes",
       "name": "Ryan R. Hughes",
       "number": null,
@@ -677,7 +677,51 @@
       "connection_count": 0
     },
     {
-      "id": 42,
+      "id": 39,
+      "slug": "ryan-jones",
+      "name": "Ryan Jones",
+      "number": null,
+      "short": "Flighty founder and CEO",
+      "title": "App entrepreneur; founder and CEO of the flight-tracking app Flighty, a 2023 Apple Design Award winner; creator of the weather app Weather Line",
+      "photo": "/images/ryans/ryan-jones.jpg",
+      "photo_credit": "X profile photo of @rjonesy",
+      "photo_license": "public profile photo",
+      "photo_source": "https://x.com/rjonesy",
+      "birth_year_min": null,
+      "birth_year_max": null,
+      "birth_place": null,
+      "website": "https://flighty.com",
+      "lead_summary": "**Ryan Jones** is an American app entrepreneur based in Austin, Texas, and the founder and CEO of Flighty, a flight-tracking app for Apple devices [1][3][9]. His X bio describes him as \"Founder CEO @Flighty,\" an \"Apple Design Award Winner,\" and someone who \"Sold @weatherlineapp,\" and lists him as an alumnus of Duke University and Apple [1]. Flighty won the 2023 Apple Design Award for Interaction and was a finalist for Apple's 2023 iPhone App of the Year [7][8][27]. Before Flighty, he created Weather Line, an iPhone weather app launched in 2013 that was sold to an unnamed buyer in March 2021 [1",
+      "occupations": [
+        "entrepreneur",
+        "product-designer",
+        "app-developer"
+      ],
+      "known_for": [
+        "Founding and leading Flighty, a flight-tracking app for Apple devices",
+        "Flighty's 2023 Apple Design Award for Interaction",
+        "Flighty being named a finalist for Apple's 2023 iPhone App of the Year",
+        "Creating Weather Line, an iOS weather app built around a temperature line graph, which was sold to an unnamed buyer in 2021",
+        "Posts on X about app design, Apple products, and AI tools"
+      ],
+      "social": [
+        {
+          "platform": "x",
+          "handle": "rjonesy",
+          "url": "https://x.com/rjonesy"
+        }
+      ],
+      "featured_on": null,
+      "status": "published",
+      "clusters": [
+        "founder",
+        "tech",
+        "design"
+      ],
+      "connection_count": 0
+    },
+    {
+      "id": 43,
       "slug": "ryan-miller",
       "name": "Ryan Miller",
       "number": null,
@@ -713,7 +757,7 @@
       "connection_count": 0
     },
     {
-      "id": 45,
+      "id": 46,
       "slug": "ryan-perry",
       "name": "Ryan Perry",
       "number": null,
@@ -754,7 +798,7 @@
       "connection_count": 0
     },
     {
-      "id": 58,
+      "id": 60,
       "slug": "selkis",
       "name": "Ryan Selkis",
       "number": null,
@@ -796,7 +840,7 @@
       "connection_count": 0
     },
     {
-      "id": 59,
+      "id": 61,
       "slug": "serhant",
       "name": "Ryan Serhant",
       "number": null,
@@ -842,7 +886,7 @@
       "connection_count": 3
     },
     {
-      "id": 61,
+      "id": 63,
       "slug": "smith",
       "name": "Ryan Smith",
       "number": null,
