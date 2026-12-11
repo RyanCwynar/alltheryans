@@ -441,6 +441,18 @@
       "photo": "/images/ryans/ryan-hollinger.jpg"
     },
     {
+      "id": "ryan-jones",
+      "slug": "ryan-jones",
+      "name": "Ryan Jones",
+      "number": null,
+      "clusters": [
+        "founder",
+        "tech",
+        "design"
+      ],
+      "photo": "/images/ryans/ryan-jones.jpg"
+    },
+    {
       "id": "ryan-leonard",
       "slug": "ryan-leonard",
       "name": "Ryan Leonard",

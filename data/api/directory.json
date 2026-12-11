@@ -1,8 +1,8 @@
 {
-  "count": 62,
+  "count": 63,
   "ryans": [
     {
-      "id": 55,
+      "id": 56,
       "slug": "ryangrowthh",
       "name": "Ryan (@ryangrowthh)",
       "number": 6,
@@ -152,7 +152,7 @@
       "connection_count": 0
     },
     {
-      "id": 53,
+      "id": 54,
       "slug": "ryan-t-brown",
       "name": "Ryan T. Brown",
       "number": null,
@@ -1330,6 +1330,50 @@
       "connection_count": 0
     },
     {
+      "id": 38,
+      "slug": "ryan-jones",
+      "name": "Ryan Jones",
+      "number": null,
+      "short": "Flighty founder and CEO",
+      "title": "App entrepreneur; founder and CEO of the flight-tracking app Flighty, a 2023 Apple Design Award winner; creator of the weather app Weather Line",
+      "photo": "/images/ryans/ryan-jones.jpg",
+      "photo_credit": "X profile photo of @rjonesy",
+      "photo_license": "public profile photo",
+      "photo_source": "https://x.com/rjonesy",
+      "birth_year_min": null,
+      "birth_year_max": null,
+      "birth_place": null,
+      "website": "https://flighty.com",
+      "lead_summary": "**Ryan Jones** is an American app entrepreneur based in Austin, Texas, and the founder and CEO of Flighty, a flight-tracking app for Apple devices [1][3][9]. His X bio describes him as \"Founder CEO @Flighty,\" an \"Apple Design Award Winner,\" and someone who \"Sold @weatherlineapp,\" and lists him as an alumnus of Duke University and Apple [1]. Flighty won the 2023 Apple Design Award for Interaction and was a finalist for Apple's 2023 iPhone App of the Year [7][8][27]. Before Flighty, he created Weather Line, an iPhone weather app launched in 2013 that was sold to an unnamed buyer in March 2021 [1",
+      "occupations": [
+        "entrepreneur",
+        "product-designer",
+        "app-developer"
+      ],
+      "known_for": [
+        "Founding and leading Flighty, a flight-tracking app for Apple devices",
+        "Flighty's 2023 Apple Design Award for Interaction",
+        "Flighty being named a finalist for Apple's 2023 iPhone App of the Year",
+        "Creating Weather Line, an iOS weather app built around a temperature line graph, which was sold to an unnamed buyer in 2021",
+        "Posts on X about app design, Apple products, and AI tools"
+      ],
+      "social": [
+        {
+          "platform": "x",
+          "handle": "rjonesy",
+          "url": "https://x.com/rjonesy"
+        }
+      ],
+      "featured_on": null,
+      "status": "published",
+      "clusters": [
+        "founder",
+        "tech",
+        "design"
+      ],
+      "connection_count": 0
+    },
+    {
       "id": 20,
       "slug": "kaji",
       "name": "Ryan Kaji",
@@ -1364,7 +1408,7 @@
       "connection_count": 0
     },
     {
-      "id": 38,
+      "id": 39,
       "slug": "ryan-leonard",
       "name": "Ryan Leonard",
       "number": 10,
@@ -1400,7 +1444,7 @@
       "connection_count": 0
     },
     {
-      "id": 39,
+      "id": 40,
       "slug": "ryan-lightbourn",
       "name": "Ryan Lightbourn",
       "number": null,
@@ -1497,7 +1541,7 @@
       "connection_count": 4
     },
     {
-      "id": 40,
+      "id": 41,
       "slug": "ryan-mckenzie",
       "name": "Ryan McKenzie",
       "number": null,
@@ -1544,7 +1588,7 @@
       "connection_count": 0
     },
     {
-      "id": 41,
+      "id": 42,
       "slug": "ryan-miller",
       "name": "Ryan Miller",
       "number": null,
@@ -1580,7 +1624,7 @@
       "connection_count": 0
     },
     {
-      "id": 42,
+      "id": 43,
       "slug": "ryan-moore",
       "name": "Ryan Moore",
       "number": 7,
@@ -1655,7 +1699,7 @@
       "connection_count": 0
     },
     {
-      "id": 43,
+      "id": 44,
       "slug": "ryan-ottley",
       "name": "Ryan Ottley",
       "number": null,
@@ -1698,7 +1742,7 @@
       "connection_count": 0
     },
     {
-      "id": 44,
+      "id": 45,
       "slug": "ryan-perry",
       "name": "Ryan Perry",
       "number": null,
@@ -1739,7 +1783,7 @@
       "connection_count": 0
     },
     {
-      "id": 45,
+      "id": 46,
       "slug": "ryan-peterman",
       "name": "Ryan Peterman",
       "number": 8,
@@ -1869,7 +1913,7 @@
       "connection_count": 2
     },
     {
-      "id": 46,
+      "id": 47,
       "slug": "ryan-poles",
       "name": "Ryan Poles",
       "number": null,
@@ -1906,7 +1950,7 @@
       "connection_count": 4
     },
     {
-      "id": 47,
+      "id": 48,
       "slug": "ryan-preece",
       "name": "Ryan Preece",
       "number": 60,
@@ -1992,7 +2036,7 @@
       "connection_count": 2
     },
     {
-      "id": 48,
+      "id": 49,
       "slug": "ryan-richter",
       "name": "Ryan Richter",
       "number": null,
@@ -2027,7 +2071,7 @@
       "connection_count": 0
     },
     {
-      "id": 49,
+      "id": 50,
       "slug": "ryan-sael",
       "name": "Ryan Sael",
       "number": null,
@@ -2075,7 +2119,7 @@
       "connection_count": 0
     },
     {
-      "id": 56,
+      "id": 57,
       "slug": "seacrest",
       "name": "Ryan Seacrest",
       "number": null,
@@ -2119,7 +2163,7 @@
       "connection_count": 2
     },
     {
-      "id": 57,
+      "id": 58,
       "slug": "selkis",
       "name": "Ryan Selkis",
       "number": null,
@@ -2161,7 +2205,7 @@
       "connection_count": 0
     },
     {
-      "id": 58,
+      "id": 59,
       "slug": "serhant",
       "name": "Ryan Serhant",
       "number": null,
@@ -2207,7 +2251,7 @@
       "connection_count": 3
     },
     {
-      "id": 59,
+      "id": 60,
       "slug": "shazier",
       "name": "Ryan Shazier",
       "number": null,
@@ -2251,7 +2295,7 @@
       "connection_count": 3
     },
     {
-      "id": 50,
+      "id": 51,
       "slug": "ryan-shrout",
       "name": "Ryan Shrout",
       "number": null,
@@ -2301,7 +2345,7 @@
       "connection_count": 0
     },
     {
-      "id": 51,
+      "id": 52,
       "slug": "ryan-singer",
       "name": "Ryan Singer",
       "number": null,
@@ -2349,7 +2393,7 @@
       "connection_count": 0
     },
     {
-      "id": 60,
+      "id": 61,
       "slug": "smith",
       "name": "Ryan Smith",
       "number": null,
@@ -2392,7 +2436,7 @@
       "connection_count": 0
     },
     {
-      "id": 52,
+      "id": 53,
       "slug": "ryan-stegman",
       "name": "Ryan Stegman",
       "number": null,
@@ -2435,7 +2479,7 @@
       "connection_count": 0
     },
     {
-      "id": 61,
+      "id": 62,
       "slug": "tedder",
       "name": "Ryan Tedder",
       "number": null,
@@ -2471,7 +2515,7 @@
       "connection_count": 0
     },
     {
-      "id": 62,
+      "id": 63,
       "slug": "trahan",
       "name": "Ryan Trahan",
       "number": null,
@@ -2510,7 +2554,7 @@
       "connection_count": 0
     },
     {
-      "id": 54,
+      "id": 55,
       "slug": "ryan-vogel",
       "name": "Ryan Vogel",
       "number": null,
@@ -2624,13 +2668,13 @@
       "slug": "tech",
       "label": "Tech Ryans",
       "kind": "cluster",
-      "count": 25
+      "count": 26
     },
     {
       "slug": "founder",
       "label": "Founder Ryans",
       "kind": "cluster",
-      "count": 20
+      "count": 21
     },
     {
       "slug": "creator",
@@ -2711,6 +2755,12 @@
       "count": 3
     },
     {
+      "slug": "design",
+      "label": "Design Ryans",
+      "kind": "cluster",
+      "count": 3
+    },
+    {
       "slug": "hardware",
       "label": "Hardware Ryans",
       "kind": "cluster",
@@ -2727,12 +2777,6 @@
       "label": "Television Ryans",
       "kind": "cluster",
       "count": 3
-    },
-    {
-      "slug": "design",
-      "label": "Design Ryans",
-      "kind": "cluster",
-      "count": 2
     },
     {
       "slug": "education",
