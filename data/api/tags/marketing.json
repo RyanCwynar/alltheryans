@@ -3,7 +3,7 @@
     "slug": "marketing",
     "label": "Marketing Ryans",
     "kind": "cluster",
-    "count": 2
+    "count": 3
   },
   "ryans": [
     {
@@ -43,6 +43,55 @@
       "clusters": [
         "founder",
         "tech",
+        "marketing"
+      ],
+      "connection_count": 0
+    },
+    {
+      "id": 36,
+      "slug": "ryan-hill",
+      "name": "Ryan Hill",
+      "number": null,
+      "short": "Lords of the Fallen CCO",
+      "title": "Chief creative officer at CI Games working on Lords of the Fallen II; previously the company's chief brand officer and global brand and marketing director",
+      "photo": "/images/ryans/ryan-hill.jpg",
+      "photo_credit": "X profile photo of @Ryvnhll",
+      "photo_license": "public profile photo",
+      "photo_source": "https://x.com/Ryvnhll",
+      "birth_year_min": null,
+      "birth_year_max": null,
+      "birth_place": null,
+      "website": "",
+      "lead_summary": "**Ryan Hill** is a video game executive who is chief creative officer at CI Games, the developer and publisher of the *Lords of the Fallen* series, and works on its sequel, *Lords of the Fallen II* [1][15][18]. His X bio reads \"Chief Creative Officer, Lords of the Fallen II\" [1]. He came to the role from marketing and brand work: game credits list him in marketing roles at Bossa Studios in 2019 and 2020 and at CI Games from 2021, and in 2025 he was publicly identified as CI Games' chief brand officer [7][8][12][13].",
+      "occupations": [
+        "executive",
+        "marketing-executive",
+        "brand-strategist"
+      ],
+      "known_for": [
+        "Chief creative officer at CI Games on Lords of the Fallen II",
+        "Hosting and leading discussion in CI Games' developer video series \"Lifting the Veil\"",
+        "Marketing and brand work on the 2023 Lords of the Fallen, whose campaign was a 2024 MCV/DEVELOP Awards finalist for Media Campaign of the Year",
+        "The Gamescom 2025 \"Tattoo Sanctum\" activation for the Lords of the Fallen II reveal",
+        "Describing the sequel as \"a game made by adults for adults\""
+      ],
+      "social": [
+        {
+          "platform": "x",
+          "handle": "Ryvnhll",
+          "url": "https://x.com/Ryvnhll"
+        },
+        {
+          "platform": "linkedin",
+          "handle": "ryan-hill-28b03934",
+          "url": "https://www.linkedin.com/in/ryan-hill-28b03934"
+        }
+      ],
+      "featured_on": null,
+      "status": "published",
+      "clusters": [
+        "entertainment",
+        "business",
         "marketing"
       ],
       "connection_count": 0
@@ -88,8 +137,8 @@
       "status": "published",
       "clusters": [
         "business",
-        "ecommerce",
         "marketing",
+        "ecommerce",
         "canada"
       ],
       "connection_count": 0

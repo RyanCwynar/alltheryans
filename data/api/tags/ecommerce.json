@@ -47,8 +47,8 @@
       "status": "published",
       "clusters": [
         "business",
-        "ecommerce",
         "marketing",
+        "ecommerce",
         "canada"
       ],
       "connection_count": 0
