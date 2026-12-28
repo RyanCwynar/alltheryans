@@ -7,7 +7,7 @@
   },
   "ryans": [
     {
-      "id": 56,
+      "id": 59,
       "slug": "ryan-t-brown",
       "name": "Ryan T. Brown",
       "number": null,
@@ -55,7 +55,7 @@
       "connection_count": 0
     },
     {
-      "id": 27,
+      "id": 28,
       "slug": "ryan-cohen",
       "name": "Ryan Cohen",
       "number": null,
@@ -96,7 +96,7 @@
       "connection_count": 0
     },
     {
-      "id": 36,
+      "id": 37,
       "slug": "ryan-hill",
       "name": "Ryan Hill",
       "number": null,
@@ -145,7 +145,7 @@
       "connection_count": 0
     },
     {
-      "id": 42,
+      "id": 44,
       "slug": "ryan-mckenzie",
       "name": "Ryan McKenzie",
       "number": null,
@@ -192,7 +192,7 @@
       "connection_count": 0
     },
     {
-      "id": 48,
+      "id": 51,
       "slug": "ryan-poles",
       "name": "Ryan Poles",
       "number": null,
@@ -274,7 +274,7 @@
       "connection_count": 2
     },
     {
-      "id": 61,
+      "id": 65,
       "slug": "serhant",
       "name": "Ryan Serhant",
       "number": null,
@@ -320,7 +320,7 @@
       "connection_count": 3
     },
     {
-      "id": 53,
+      "id": 56,
       "slug": "ryan-shrout",
       "name": "Ryan Shrout",
       "number": null,
@@ -364,13 +364,13 @@
       "clusters": [
         "tech",
         "business",
-        "hardware",
-        "media"
+        "media",
+        "hardware"
       ],
       "connection_count": 0
     },
     {
-      "id": 63,
+      "id": 67,
       "slug": "smith",
       "name": "Ryan Smith",
       "number": null,

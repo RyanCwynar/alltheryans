@@ -7,7 +7,7 @@
   },
   "ryans": [
     {
-      "id": 58,
+      "id": 62,
       "slug": "ryangrowthh",
       "name": "Ryan (@ryangrowthh)",
       "number": 6,
@@ -45,7 +45,7 @@
       "connection_count": 0
     },
     {
-      "id": 47,
+      "id": 50,
       "slug": "ryan-peterman",
       "name": "Ryan Peterman",
       "number": 8,
@@ -84,14 +84,14 @@
       "clusters": [
         "tech",
         "creator",
+        "media",
         "hardware",
-        "engineer",
-        "media"
+        "engineer"
       ],
       "connection_count": 0
     },
     {
-      "id": 26,
+      "id": 27,
       "slug": "ryan-carniato",
       "name": "Ryan Carniato",
       "number": null,
@@ -179,7 +179,7 @@
       "connection_count": 0
     },
     {
-      "id": 38,
+      "id": 39,
       "slug": "ryan-hollinger",
       "name": "Ryan Hollinger",
       "number": null,
@@ -277,7 +277,7 @@
       "connection_count": 0
     },
     {
-      "id": 41,
+      "id": 43,
       "slug": "ryan-lightbourn",
       "name": "Ryan Lightbourn",
       "number": null,
@@ -332,7 +332,7 @@
       "connection_count": 0
     },
     {
-      "id": 43,
+      "id": 45,
       "slug": "ryan-miller",
       "name": "Ryan Miller",
       "number": null,
@@ -368,7 +368,7 @@
       "connection_count": 0
     },
     {
-      "id": 45,
+      "id": 48,
       "slug": "ryan-ottley",
       "name": "Ryan Ottley",
       "number": null,
@@ -411,7 +411,7 @@
       "connection_count": 0
     },
     {
-      "id": 52,
+      "id": 55,
       "slug": "ryan-sael",
       "name": "Ryan Sael",
       "number": null,
@@ -459,7 +459,7 @@
       "connection_count": 0
     },
     {
-      "id": 55,
+      "id": 58,
       "slug": "ryan-stegman",
       "name": "Ryan Stegman",
       "number": null,
@@ -502,7 +502,7 @@
       "connection_count": 0
     },
     {
-      "id": 65,
+      "id": 69,
       "slug": "trahan",
       "name": "Ryan Trahan",
       "number": null,
@@ -541,7 +541,7 @@
       "connection_count": 0
     },
     {
-      "id": 33,
+      "id": 34,
       "slug": "ryan-hall",
       "name": "Ryan Hall, Y'all",
       "number": null,

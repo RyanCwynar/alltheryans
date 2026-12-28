@@ -3,11 +3,11 @@
     "slug": "author",
     "label": "Author Ryans",
     "kind": "cluster",
-    "count": 3
+    "count": 4
   },
   "ryans": [
     {
-      "id": 37,
+      "id": 38,
       "slug": "ryan-holiday",
       "name": "Ryan Holiday",
       "number": 5,
@@ -50,7 +50,59 @@
       "connection_count": 2
     },
     {
-      "id": 62,
+      "id": 41,
+      "slug": "ryan-k-rigney",
+      "name": "Ryan K. Rigney",
+      "number": null,
+      "short": "Marketing at Discord",
+      "title": "Marketing director at Discord, formerly a marketing partner at a16z speedrun and a communications and marketing lead on League of Legends, PUBG, Apex Legends and Omega Strikers; author of Buttonless and writer of the Push to Talk newsletter",
+      "photo": "/images/ryans/ryan-k-rigney.jpg",
+      "photo_credit": "X profile photo of @RKRigney",
+      "photo_license": "public profile photo",
+      "photo_source": "https://x.com/RKRigney",
+      "birth_year_min": null,
+      "birth_year_max": null,
+      "birth_place": null,
+      "website": "https://www.pushtotalk.gg/",
+      "lead_summary": "**Ryan K. Rigney** is a video game marketing and communications executive and writer. Since 2026 he has been marketing director at Discord [1][2][9]. Before that he was a Marketing Partner at Andreessen Horowitz's a16z speedrun accelerator program [35][23], and earlier he worked in communications and marketing on several large online games, including League of Legends and Teamfight Tactics at Riot Games, PUBG, Apex Legends at Respawn Entertainment, and Omega Strikers at Odyssey Interactive [7][8][32].",
+      "occupations": [
+        "marketing-executive",
+        "journalist",
+        "writer",
+        "author",
+        "publisher"
+      ],
+      "known_for": [
+        "Marketing director at Discord",
+        "Communications and marketing work on League of Legends, Teamfight Tactics, PUBG, Apex Legends and Omega Strikers",
+        "Marketing Partner at a16z speedrun",
+        "Buttonless: Incredible iPhone and iPad Games and the Stories Behind Them (2011)",
+        "The Push to Talk newsletter on games marketing and games culture",
+        "Co-founding the print and digital magazine Chisel with Jason Killingsworth (2026)"
+      ],
+      "social": [
+        {
+          "platform": "x",
+          "handle": "RKRigney",
+          "url": "https://x.com/RKRigney"
+        },
+        {
+          "platform": "substack",
+          "handle": "rkrigney",
+          "url": "https://substack.com/@rkrigney"
+        }
+      ],
+      "featured_on": null,
+      "status": "published",
+      "clusters": [
+        "media",
+        "marketing",
+        "author"
+      ],
+      "connection_count": 0
+    },
+    {
+      "id": 66,
       "slug": "shazier",
       "name": "Ryan Shazier",
       "number": null,
@@ -94,7 +146,7 @@
       "connection_count": 3
     },
     {
-      "id": 54,
+      "id": 57,
       "slug": "ryan-singer",
       "name": "Ryan Singer",
       "number": null,

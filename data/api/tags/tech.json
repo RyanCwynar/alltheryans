@@ -3,7 +3,7 @@
     "slug": "tech",
     "label": "Tech Ryans",
     "kind": "cluster",
-    "count": 27
+    "count": 29
   },
   "ryans": [
     {
@@ -50,7 +50,7 @@
       "connection_count": 1
     },
     {
-      "id": 30,
+      "id": 31,
       "slug": "ryan-dunwoody",
       "name": "Ryan Dunwoody",
       "number": 2,
@@ -97,7 +97,7 @@
       "connection_count": 0
     },
     {
-      "id": 31,
+      "id": 32,
       "slug": "ryan-florence",
       "name": "Ryan Florence",
       "number": 4,
@@ -140,7 +140,7 @@
       "connection_count": 0
     },
     {
-      "id": 44,
+      "id": 46,
       "slug": "ryan-moore",
       "name": "Ryan Moore",
       "number": 7,
@@ -181,7 +181,7 @@
       "connection_count": 0
     },
     {
-      "id": 47,
+      "id": 50,
       "slug": "ryan-peterman",
       "name": "Ryan Peterman",
       "number": 8,
@@ -220,14 +220,14 @@
       "clusters": [
         "tech",
         "creator",
+        "media",
         "hardware",
-        "engineer",
-        "media"
+        "engineer"
       ],
       "connection_count": 0
     },
     {
-      "id": 32,
+      "id": 33,
       "slug": "ryan-greenblatt",
       "name": "Ryan Greenblatt",
       "number": 9,
@@ -341,7 +341,7 @@
       "connection_count": 0
     },
     {
-      "id": 26,
+      "id": 27,
       "slug": "ryan-carniato",
       "name": "Ryan Carniato",
       "number": null,
@@ -729,7 +729,7 @@
       "connection_count": 0
     },
     {
-      "id": 50,
+      "id": 53,
       "slug": "ryan-r-hughes",
       "name": "Ryan R. Hughes",
       "number": null,
@@ -781,7 +781,7 @@
       "connection_count": 0
     },
     {
-      "id": 39,
+      "id": 40,
       "slug": "ryan-jones",
       "name": "Ryan Jones",
       "number": null,
@@ -825,7 +825,7 @@
       "connection_count": 0
     },
     {
-      "id": 41,
+      "id": 43,
       "slug": "ryan-lightbourn",
       "name": "Ryan Lightbourn",
       "number": null,
@@ -880,7 +880,60 @@
       "connection_count": 0
     },
     {
-      "id": 46,
+      "id": 47,
+      "slug": "ryan-orbuch",
+      "name": "Ryan Orbuch",
+      "number": null,
+      "short": "Lowercarbon partner",
+      "title": "Partner at Lowercarbon Capital who leads the firm's carbon removal work; previously helped start and led Stripe's carbon removal procurement program, and co-created the student task app Finish",
+      "photo": "/images/ryans/ryan-orbuch.jpg",
+      "photo_credit": "X profile photo of @orbuch",
+      "photo_license": "public profile photo",
+      "photo_source": "https://x.com/orbuch",
+      "birth_year_min": null,
+      "birth_year_max": null,
+      "birth_place": null,
+      "website": "https://www.orbuch.com/",
+      "lead_summary": "**Ryan Orbuch** is an investor, entrepreneur and writer, and a partner at Lowercarbon Capital, where he leads the firm's work in carbon removal [1][2][5]. Before joining Lowercarbon in 2022, he worked at Stripe, where he helped initiate and led the company's carbon removal procurement program, which speaker biographies describe as the predecessor to the Frontier advance market commitment [2][4][34]. He wrote Stripe's May 2020 announcement of its first carbon removal purchases [24].",
+      "occupations": [
+        "investor",
+        "entrepreneur",
+        "product-manager",
+        "product-designer",
+        "writer"
+      ],
+      "known_for": [
+        "Leading Lowercarbon Capital's carbon removal work as a partner",
+        "Helping initiate and lead Stripe's carbon removal procurement program, the predecessor to the Frontier advance market commitment",
+        "Writing Stripe's May 2020 announcement of its first carbon removal purchases",
+        "Co-creating and designing Finish, a task-management app that won a 2013 Apple Design Award in the student category",
+        "Co-founding the education software startup Volley",
+        "Natural General Intelligence, a September 2026 essay proposing a foundation model of the Earth's state and dynamics",
+        "Board roles at the carbon registry Isometric and the carbon removal company Vaulted Deep"
+      ],
+      "social": [
+        {
+          "platform": "x",
+          "handle": "orbuch",
+          "url": "https://x.com/orbuch"
+        },
+        {
+          "platform": "github",
+          "handle": "orbuch",
+          "url": "https://github.com/orbuch"
+        }
+      ],
+      "featured_on": null,
+      "status": "published",
+      "clusters": [
+        "founder",
+        "tech",
+        "investor"
+      ],
+      "connection_count": 0
+    },
+    {
+      "id": 49,
       "slug": "ryan-perry",
       "name": "Ryan Perry",
       "number": null,
@@ -921,7 +974,7 @@
       "connection_count": 0
     },
     {
-      "id": 52,
+      "id": 55,
       "slug": "ryan-sael",
       "name": "Ryan Sael",
       "number": null,
@@ -969,7 +1022,7 @@
       "connection_count": 0
     },
     {
-      "id": 60,
+      "id": 64,
       "slug": "selkis",
       "name": "Ryan Selkis",
       "number": null,
@@ -1011,7 +1064,7 @@
       "connection_count": 0
     },
     {
-      "id": 53,
+      "id": 56,
       "slug": "ryan-shrout",
       "name": "Ryan Shrout",
       "number": null,
@@ -1055,13 +1108,13 @@
       "clusters": [
         "tech",
         "business",
-        "hardware",
-        "media"
+        "media",
+        "hardware"
       ],
       "connection_count": 0
     },
     {
-      "id": 54,
+      "id": 57,
       "slug": "ryan-singer",
       "name": "Ryan Singer",
       "number": null,
@@ -1109,7 +1162,7 @@
       "connection_count": 0
     },
     {
-      "id": 63,
+      "id": 67,
       "slug": "smith",
       "name": "Ryan Smith",
       "number": null,
@@ -1152,7 +1205,7 @@
       "connection_count": 0
     },
     {
-      "id": 57,
+      "id": 60,
       "slug": "ryan-vogel",
       "name": "Ryan Vogel",
       "number": null,
@@ -1207,6 +1260,50 @@
         "open-source",
         "developer-tools",
         "florida"
+      ],
+      "connection_count": 0
+    },
+    {
+      "id": 61,
+      "slug": "ryan-williams",
+      "name": "Ryan Williams",
+      "number": null,
+      "short": "MIT theorist, Gödel Prize",
+      "title": "Theoretical computer scientist; Professor of Electrical Engineering and Computer Science at MIT and CSAIL, known for circuit lower bounds proved through algorithms, and winner of the 2024 Gödel Prize",
+      "photo": "/images/ryans/ryan-williams.jpg",
+      "photo_credit": "X profile photo of @rrwilliams",
+      "photo_license": "public profile photo",
+      "photo_source": "https://x.com/rrwilliams",
+      "birth_year_min": 1978,
+      "birth_year_max": 1979,
+      "birth_place": null,
+      "website": "https://people.csail.mit.edu/rrw/",
+      "lead_summary": "**Richard Ryan Williams**, known as **Ryan Williams**, is a theoretical computer scientist and a professor of electrical engineering and computer science at the Massachusetts Institute of Technology, where he has been on the faculty since 2017 [6][7][25]. His research is in algorithm design and computational complexity theory, with an emphasis on connections between the two [6][13]. In a CSAIL Alliances spotlight, he said that \"the problem of proving lower bounds is among the greatest scientific mysteries of our time\" [35]. He received the 2024 Gödel Prize for his 2011 paper \"Non-Uniform ACC C",
+      "occupations": [
+        "computer-scientist",
+        "researcher",
+        "educator"
+      ],
+      "known_for": [
+        "Proving that NEXP does not have polynomial-size non-uniform ACC circuits (CCC 2011), for which he received the 2024 Gödel Prize",
+        "The 'algorithms to lower bounds' approach to circuit complexity",
+        "Simulating time-bounded computation in roughly square-root space (STOC 2025 best paper)",
+        "A faster all-pairs shortest paths algorithm based on circuit complexity (STOC 2014)",
+        "Work in fine-grained complexity with his wife, Virginia Vassilevska Williams",
+        "Notes and AI-assisted manuscripts on the 2026 refutations of the Exponential Time Hypothesis and related results"
+      ],
+      "social": [
+        {
+          "platform": "x",
+          "handle": "rrwilliams",
+          "url": "https://x.com/rrwilliams"
+        }
+      ],
+      "featured_on": null,
+      "status": "published",
+      "clusters": [
+        "tech",
+        "education"
       ],
       "connection_count": 0
     }

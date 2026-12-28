@@ -1,6 +1,6 @@
 {
   "ryan": {
-    "id": 53,
+    "id": 56,
     "slug": "ryan-shrout",
     "name": "Ryan Shrout",
     "number": null,
@@ -44,8 +44,8 @@
     "clusters": [
       "tech",
       "business",
-      "hardware",
-      "media"
+      "media",
+      "hardware"
     ],
     "connection_count": 0,
     "birth": {

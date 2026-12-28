@@ -7,7 +7,7 @@
   },
   "ryans": [
     {
-      "id": 30,
+      "id": 31,
       "slug": "ryan-dunwoody",
       "name": "Ryan Dunwoody",
       "number": 2,
@@ -54,7 +54,7 @@
       "connection_count": 0
     },
     {
-      "id": 47,
+      "id": 50,
       "slug": "ryan-peterman",
       "name": "Ryan Peterman",
       "number": 8,
@@ -93,14 +93,14 @@
       "clusters": [
         "tech",
         "creator",
+        "media",
         "hardware",
-        "engineer",
-        "media"
+        "engineer"
       ],
       "connection_count": 0
     },
     {
-      "id": 53,
+      "id": 56,
       "slug": "ryan-shrout",
       "name": "Ryan Shrout",
       "number": null,
@@ -144,8 +144,8 @@
       "clusters": [
         "tech",
         "business",
-        "hardware",
-        "media"
+        "media",
+        "hardware"
       ],
       "connection_count": 0
     }
