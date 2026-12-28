@@ -294,6 +294,19 @@
       "photo": "/images/ryans/ryan-blaney.jpg"
     },
     {
+      "id": "ryan-cameron",
+      "slug": "ryan-cameron",
+      "name": "Ryan Cameron",
+      "number": null,
+      "clusters": [
+        "entertainment",
+        "sports",
+        "media",
+        "radio"
+      ],
+      "photo": "/images/ryans/ryan-cameron.jpg"
+    },
+    {
       "id": "ryan-carniato",
       "slug": "ryan-carniato",
       "name": "Ryan Carniato",
@@ -465,6 +478,18 @@
       "photo": "/images/ryans/ryan-jones.jpg"
     },
     {
+      "id": "ryan-k-rigney",
+      "slug": "ryan-k-rigney",
+      "name": "Ryan K. Rigney",
+      "number": null,
+      "clusters": [
+        "media",
+        "marketing",
+        "author"
+      ],
+      "photo": "/images/ryans/ryan-k-rigney.jpg"
+    },
+    {
       "id": "ryan-leonard",
       "slug": "ryan-leonard",
       "name": "Ryan Leonard",
@@ -527,6 +552,18 @@
       "photo": "/images/ryans/ryan-moore.jpg"
     },
     {
+      "id": "ryan-orbuch",
+      "slug": "ryan-orbuch",
+      "name": "Ryan Orbuch",
+      "number": null,
+      "clusters": [
+        "founder",
+        "tech",
+        "investor"
+      ],
+      "photo": "/images/ryans/ryan-orbuch.jpg"
+    },
+    {
       "id": "ryan-ottley",
       "slug": "ryan-ottley",
       "name": "Ryan Ottley",
@@ -560,9 +597,9 @@
       "clusters": [
         "tech",
         "creator",
+        "media",
         "hardware",
-        "engineer",
-        "media"
+        "engineer"
       ],
       "photo": "/images/ryans/ryan-peterman.jpg"
     },
@@ -635,8 +672,8 @@
       "clusters": [
         "tech",
         "business",
-        "hardware",
-        "media"
+        "media",
+        "hardware"
       ],
       "photo": "/images/ryans/ryan-shrout.jpg"
     },
@@ -689,6 +726,17 @@
         "florida"
       ],
       "photo": "/images/ryans/ryan-vogel.jpg"
+    },
+    {
+      "id": "ryan-williams",
+      "slug": "ryan-williams",
+      "name": "Ryan Williams",
+      "number": null,
+      "clusters": [
+        "tech",
+        "education"
+      ],
+      "photo": "/images/ryans/ryan-williams.jpg"
     },
     {
       "id": "ryangrowthh",

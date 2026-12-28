@@ -3,7 +3,7 @@
     "slug": "founder",
     "label": "Founder Ryans",
     "kind": "cluster",
-    "count": 22
+    "count": 23
   },
   "ryans": [
     {
@@ -50,7 +50,7 @@
       "connection_count": 1
     },
     {
-      "id": 30,
+      "id": 31,
       "slug": "ryan-dunwoody",
       "name": "Ryan Dunwoody",
       "number": 2,
@@ -97,7 +97,7 @@
       "connection_count": 0
     },
     {
-      "id": 31,
+      "id": 32,
       "slug": "ryan-florence",
       "name": "Ryan Florence",
       "number": 4,
@@ -140,7 +140,7 @@
       "connection_count": 0
     },
     {
-      "id": 44,
+      "id": 46,
       "slug": "ryan-moore",
       "name": "Ryan Moore",
       "number": 7,
@@ -338,7 +338,7 @@
       "connection_count": 0
     },
     {
-      "id": 27,
+      "id": 28,
       "slug": "ryan-cohen",
       "name": "Ryan Cohen",
       "number": null,
@@ -586,7 +586,7 @@
       "connection_count": 0
     },
     {
-      "id": 50,
+      "id": 53,
       "slug": "ryan-r-hughes",
       "name": "Ryan R. Hughes",
       "number": null,
@@ -677,7 +677,7 @@
       "connection_count": 0
     },
     {
-      "id": 39,
+      "id": 40,
       "slug": "ryan-jones",
       "name": "Ryan Jones",
       "number": null,
@@ -721,7 +721,7 @@
       "connection_count": 0
     },
     {
-      "id": 43,
+      "id": 45,
       "slug": "ryan-miller",
       "name": "Ryan Miller",
       "number": null,
@@ -757,7 +757,60 @@
       "connection_count": 0
     },
     {
-      "id": 46,
+      "id": 47,
+      "slug": "ryan-orbuch",
+      "name": "Ryan Orbuch",
+      "number": null,
+      "short": "Lowercarbon partner",
+      "title": "Partner at Lowercarbon Capital who leads the firm's carbon removal work; previously helped start and led Stripe's carbon removal procurement program, and co-created the student task app Finish",
+      "photo": "/images/ryans/ryan-orbuch.jpg",
+      "photo_credit": "X profile photo of @orbuch",
+      "photo_license": "public profile photo",
+      "photo_source": "https://x.com/orbuch",
+      "birth_year_min": null,
+      "birth_year_max": null,
+      "birth_place": null,
+      "website": "https://www.orbuch.com/",
+      "lead_summary": "**Ryan Orbuch** is an investor, entrepreneur and writer, and a partner at Lowercarbon Capital, where he leads the firm's work in carbon removal [1][2][5]. Before joining Lowercarbon in 2022, he worked at Stripe, where he helped initiate and led the company's carbon removal procurement program, which speaker biographies describe as the predecessor to the Frontier advance market commitment [2][4][34]. He wrote Stripe's May 2020 announcement of its first carbon removal purchases [24].",
+      "occupations": [
+        "investor",
+        "entrepreneur",
+        "product-manager",
+        "product-designer",
+        "writer"
+      ],
+      "known_for": [
+        "Leading Lowercarbon Capital's carbon removal work as a partner",
+        "Helping initiate and lead Stripe's carbon removal procurement program, the predecessor to the Frontier advance market commitment",
+        "Writing Stripe's May 2020 announcement of its first carbon removal purchases",
+        "Co-creating and designing Finish, a task-management app that won a 2013 Apple Design Award in the student category",
+        "Co-founding the education software startup Volley",
+        "Natural General Intelligence, a September 2026 essay proposing a foundation model of the Earth's state and dynamics",
+        "Board roles at the carbon registry Isometric and the carbon removal company Vaulted Deep"
+      ],
+      "social": [
+        {
+          "platform": "x",
+          "handle": "orbuch",
+          "url": "https://x.com/orbuch"
+        },
+        {
+          "platform": "github",
+          "handle": "orbuch",
+          "url": "https://github.com/orbuch"
+        }
+      ],
+      "featured_on": null,
+      "status": "published",
+      "clusters": [
+        "founder",
+        "tech",
+        "investor"
+      ],
+      "connection_count": 0
+    },
+    {
+      "id": 49,
       "slug": "ryan-perry",
       "name": "Ryan Perry",
       "number": null,
@@ -798,7 +851,7 @@
       "connection_count": 0
     },
     {
-      "id": 60,
+      "id": 64,
       "slug": "selkis",
       "name": "Ryan Selkis",
       "number": null,
@@ -840,7 +893,7 @@
       "connection_count": 0
     },
     {
-      "id": 61,
+      "id": 65,
       "slug": "serhant",
       "name": "Ryan Serhant",
       "number": null,
@@ -886,7 +939,7 @@
       "connection_count": 3
     },
     {
-      "id": 63,
+      "id": 67,
       "slug": "smith",
       "name": "Ryan Smith",
       "number": null,

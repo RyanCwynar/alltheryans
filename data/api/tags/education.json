@@ -3,7 +3,7 @@
     "slug": "education",
     "label": "Education Ryans",
     "kind": "cluster",
-    "count": 2
+    "count": 3
   },
   "ryans": [
     {
@@ -48,7 +48,7 @@
       "connection_count": 0
     },
     {
-      "id": 29,
+      "id": 30,
       "slug": "ryan-day",
       "name": "Ryan Day",
       "number": null,
@@ -89,6 +89,50 @@
         "sports"
       ],
       "connection_count": 4
+    },
+    {
+      "id": 61,
+      "slug": "ryan-williams",
+      "name": "Ryan Williams",
+      "number": null,
+      "short": "MIT theorist, Gödel Prize",
+      "title": "Theoretical computer scientist; Professor of Electrical Engineering and Computer Science at MIT and CSAIL, known for circuit lower bounds proved through algorithms, and winner of the 2024 Gödel Prize",
+      "photo": "/images/ryans/ryan-williams.jpg",
+      "photo_credit": "X profile photo of @rrwilliams",
+      "photo_license": "public profile photo",
+      "photo_source": "https://x.com/rrwilliams",
+      "birth_year_min": 1978,
+      "birth_year_max": 1979,
+      "birth_place": null,
+      "website": "https://people.csail.mit.edu/rrw/",
+      "lead_summary": "**Richard Ryan Williams**, known as **Ryan Williams**, is a theoretical computer scientist and a professor of electrical engineering and computer science at the Massachusetts Institute of Technology, where he has been on the faculty since 2017 [6][7][25]. His research is in algorithm design and computational complexity theory, with an emphasis on connections between the two [6][13]. In a CSAIL Alliances spotlight, he said that \"the problem of proving lower bounds is among the greatest scientific mysteries of our time\" [35]. He received the 2024 Gödel Prize for his 2011 paper \"Non-Uniform ACC C",
+      "occupations": [
+        "computer-scientist",
+        "researcher",
+        "educator"
+      ],
+      "known_for": [
+        "Proving that NEXP does not have polynomial-size non-uniform ACC circuits (CCC 2011), for which he received the 2024 Gödel Prize",
+        "The 'algorithms to lower bounds' approach to circuit complexity",
+        "Simulating time-bounded computation in roughly square-root space (STOC 2025 best paper)",
+        "A faster all-pairs shortest paths algorithm based on circuit complexity (STOC 2014)",
+        "Work in fine-grained complexity with his wife, Virginia Vassilevska Williams",
+        "Notes and AI-assisted manuscripts on the 2026 refutations of the Exponential Time Hypothesis and related results"
+      ],
+      "social": [
+        {
+          "platform": "x",
+          "handle": "rrwilliams",
+          "url": "https://x.com/rrwilliams"
+        }
+      ],
+      "featured_on": null,
+      "status": "published",
+      "clusters": [
+        "tech",
+        "education"
+      ],
+      "connection_count": 0
     }
   ]
 }

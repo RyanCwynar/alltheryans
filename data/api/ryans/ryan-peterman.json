@@ -1,6 +1,6 @@
 {
   "ryan": {
-    "id": 47,
+    "id": 50,
     "slug": "ryan-peterman",
     "name": "Ryan Peterman",
     "number": 8,
@@ -39,9 +39,9 @@
     "clusters": [
       "tech",
       "creator",
+      "media",
       "hardware",
-      "engineer",
-      "media"
+      "engineer"
     ],
     "connection_count": 0,
     "birth": {
